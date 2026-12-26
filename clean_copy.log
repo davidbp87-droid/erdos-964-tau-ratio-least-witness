@@ -1,0 +1,6 @@
+Clean-copy test 2026-12-26: copied package to a fresh directory,
+compiled solve964.c, ran ./solve964 20000000 12: found 91/91,
+max first n=12813632 at 11/7, agreeing with results964.csv for all
+p,q<=12. Full verify.py in package directory: witnesses
+factor-checked 929, first occurrences p,q<=12 recomputed 91/91,
+negative control passed, VERIFY OK (~40 s).
